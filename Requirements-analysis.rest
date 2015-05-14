@@ -1,0 +1,11 @@
+Purpose
+-------
+
+This is a dumping ground for questions and discussion points related to requirements or architecture.
+
+Detail
+------
+
+[Design and requirements analysis questions]
+
+
